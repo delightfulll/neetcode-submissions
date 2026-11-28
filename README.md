@@ -1,7 +1,6 @@
 # NeetCode Solutions — @delightfulll
 
 
----
 
 ## What is this?
 
